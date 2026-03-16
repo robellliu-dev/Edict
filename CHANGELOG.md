@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.21.0](https://github.com/Sowiedu/Edict/compare/v1.20.0...v1.21.0) (2026-03-16)
+
+
+### Features
+
+* **compact:** default returnType to Int and arm pattern to wildcard ([91616a8](https://github.com/Sowiedu/Edict/commit/91616a8563c1f3c8098d9be74334689a937cb5bf))
+* **quickjs:** add bundleSource option for fs-free environments ([c056b4d](https://github.com/Sowiedu/Edict/commit/c056b4d35d8f07427ab88156a5c53bad1df00721))
+* **quickjs:** add EdictQuickJS self-hosting PoC with integration tests ([#156](https://github.com/Sowiedu/Edict/issues/156)) ([75c4443](https://github.com/Sowiedu/Edict/commit/75c44431574c6d0e009c5848d5332256e18cdd99))
+
+
+### Bug Fixes
+
+* **test:** add missing returnType to if-without-else pipeline test ([c341c51](https://github.com/Sowiedu/Edict/commit/c341c517d499ce8a9083f17194b19c5f790e776a))
+
 ## [1.20.0](https://github.com/Sowiedu/Edict/compare/v1.19.0...v1.20.0) (2026-03-16)
 
 
