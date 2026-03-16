@@ -328,3 +328,10 @@ Edict is free and open source under the MIT license. If your agents find it valu
 ## License
 
 [MIT](LICENSE)
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-16
